@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos | Caio Suppa</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Grid inteligente para organizar os blocos de projetos */
+        .projetos-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+            gap: 2rem; 
+            margin-top: 2rem;
+        }
+        
+        /* Imagens dos projetos com proporção protegida e zoom sutil no hover */
+        .projeto-container-img {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 1.2rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .projeto-img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            transition: transform 0.5s ease;
+        }
+        .projeto-card:hover .projeto-img {
+            transform: scale(1.05);
+        }
+
+        /* Caixa de Destaque para Métricas e Insights */
+        .insight { 
+            background: rgba(79, 70, 229, 0.1); 
+            border-left: 4px solid var(--primaria); 
+            padding: 12px; 
+            margin-top: 1.2rem; 
+            font-style: italic; 
+            font-size: 0.9rem; 
+            color: #cbd5e1;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Pequenas etiquetas de tecnologias utilizadas */
+        .tech-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.05);
+            color: #94a3b8;
+            padding: 4px 10px;
+            border-radius: 4px;
+            margin-right: 6px;
+            margin-bottom: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        /* Badge clicável e flutuante do React Native incorporado */
+        .badge-react {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(0, 216, 255, 0.08);
+            border: 1px solid rgba(0, 216, 255, 0.2);
+            color: #00d8ff !important;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.8rem;
+            transition: all 0.3s ease;
+        }
+        .badge-react:hover {
+            background: #00d8ff;
+            color: #0f172a !important;
+            box-shadow: 0 0 10px rgba(0, 216, 255, 0.4);
+        }
+        .badge-react img { width: 14px; height: 14px; }
+    </style>
+</head>
+<body>
+
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li><a href="index.html" class="menu-link">Início</a></li>
+            <li><a href="sobre.html" class="menu-link">Sobre</a></li>
+            <li><a href="projetos.html" class="menu-link active">Projetos</a></li>
+            <li><a href="contato.html" class="menu-link">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main class="container-pagina" style="max-width: 1100px;">
+        <h2 class="subtitulo">Trabalhos Realizados</h2>
+        
+        <div class="projetos-grid">
+            
+            <div class="projeto-card" style="background: #1e293b; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <div class="projeto-container-img">
+                        <img src="img/focinhofeliz.png" class="projeto-img" alt="CeikTech ERP">
+                    </div>
+                    <div style="margin-bottom: 0.8rem;">
+                        <span class="tech-tag">PHP</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Groq API</span>
+                        <span class="tech-tag">Dashboards</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    <h3 style="color: #fff; font-size: 1.4rem; margin-bottom: 0.5rem;">CeikTech / Easy Automation</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 0;">
+                        Dashboard administrativo focado em automação comercial e controle de estoques. Integra um chatbot inteligente para geração de relatórios de auditoria e insights preditivos em tempo real.
+                    </p>
+                </div>
+                <div class="insight">
+                    "Insight: Redução de 40% na latência de processamento de dados via cache lógico estruturado."
+                </div>
+            </div>
+            
+            <div class="projeto-card" style="background: #1e293b; padding: 2rem; display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <div class="projeto-container-img">
+                        <img src="img/cod.png" class="projeto-img" alt="App Gestão Mobile">
+                    </div>
+                    <div style="margin-bottom: 0.8rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+                        <div>
+                            <span class="tech-tag">Expo</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Arquitetura</span>
+                        </div>
+                        <a href="https://snack.expo.dev/@caiosuppa/app010" target="_blank" class="badge-react">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"> React Native
+                        </a>
+                    </div>
+                    <h3 style="color: #fff; font-size: 1.4rem; margin-bottom: 0.5rem;">App Gestão Mobile</h3>
+                    <p style="color: #94a3b8; font-size: 0.95rem; line-height: 1.6; margin-bottom: 0;">
+                        Aplicativo móvel multiplataforma com módulos avançados de cadastro e gerenciamento de clientes, usuários e produtos. Desenvolvido com login autenticado e tratamento rígido de sessões locais.
+                        <br> Para testar o sistema, Login: <strong>adm</strong> senha: <strong>123</strong>
+                    </p>
+                </div>
+                <div class="insight">
+                    "Insight: Sincronização dinâmica offline-first garantindo consistência mesmo em conexões instáveis."
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-social">
+            <a href="https://instagram.com/caiosuppa" target="_blank"><img src="img/icone-de-midia-social-do-vetor-instagram-7-de-junho-de-2021-banguecoque-tailandia.png" alt="Instagram"></a>
+            <a href="https://linkedin.com/in/caiosuppa" target="_blank"><img src="img/vecteezy_linkedin-logo-png-linkedin-icon-transparent-png_18930587.png" alt="LinkedIn"></a>
+            <a href="https://github.com/caiosuppa" target="_blank"><img src="img/vecteezy_github-logo-transparent-background_46437248.png" alt="GitHub"></a>
+        </div>
+        <p>© 2026 Caio Suppa. Projetando o Futuro da Tecnologia.</p>
+    </footer>
+    
+</body>
+</html>
